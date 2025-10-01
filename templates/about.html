@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+
+{% block title %}About - anonysms{% endblock %}
+
+{% block content %}
+<div class="about-container">
+    <div class="about-content">
+        <h1><i class="fas fa-info-circle"></i> About anonysms</h1>
+        
+        <div class="about-section">
+            <h2>What is anonysms?</h2>
+            <p>
+                anonysms is a web application that allows you to send anonymous SMS messages 
+                securely using the Twilio API. It provides a simple, user-friendly interface 
+                for sending messages without revealing your identity or personal phone number.
+            </p>
+        </div>
+
+        <div class="about-section">
+            <h2>Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Anonymous</h3>
+                    <p>Send messages without revealing your personal information</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast</h3>
+                    <p>Instant message delivery through Twilio's infrastructure</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-globe"></i>
+                    <h3>Global</h3>
+                    <p>Send messages to any phone number worldwide</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure</h3>
+                    <p>Built with security and privacy in mind</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>How It Works</h2>
+            <div class="how-it-works">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Enter Details</h3>
+                        <p>Provide the country code, phone number, and your message</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Send Message</h3>
+                        <p>Click send and your message is processed through Twilio</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Delivery</h3>
+                        <p>The recipient receives your anonymous message instantly</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Technology Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-flask"></i>
+                    <span>Flask</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-comment-sms"></i>
+                    <span>Twilio API</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-js-square"></i>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Important Notes</h2>
+            <div class="notes">
+                <div class="note-item warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h3>Responsible Use</h3>
+                        <p>Please use this service responsibly and in compliance with local laws and regulations.</p>
+                    </div>
+                </div>
+                <div class="note-item info">
+                    <i class="fas fa-info-circle"></i>
+                    <div>
+                        <h3>Twilio Service</h3>
+                        <p>This application uses Twilio's SMS API. Standard Twilio rates and terms apply.</p>
+                    </div>
+                </div>
+                <div class="note-item security">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h3>Privacy</h3>
+                        <p>No message content or recipient data is stored on our servers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Developer</h2>
+            <div class="developer-info">
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="developer-details">
+                        <h3>Zuck30</h3>
+                        <p>Full Stack Developer from Tanzania</p>
+                        <div class="developer-links">
+                            <a href="https://github.com/zuck30" target="_blank" class="developer-link">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                            <a href="mailto:mwalyangashadrack@gmail.com" class="developer-link">
+                                <i class="fas fa-envelope"></i>
+                                Email
+                            </a>
+                            <a href="https://sheddysilicon.netlify.app" target="_blank" class="developer-link">
+                                <i class="fas fa-globe"></i>
+                                Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Source Code</h2>
+            <p>
+                This project is open source. You can view the source code, report issues, 
+                or contribute to the project on GitHub.
+            </p>
+            <a href="https://github.com/zuck30/anonysms-web" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i>
+                View on GitHub
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
