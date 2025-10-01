@@ -8,7 +8,7 @@ A project for sending anonymous SMS messages with a modern web interface.
 <h3>Quick Links</h3>
 
 <div align="left">
-    <a href="https://github.com/zuck30/anonysms-web"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github" alt="" srcset=""></a>
+    <a href="https://github.com/zuck30/anonysmsweb"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github" alt="" srcset=""></a>
 </div>
 
 <br>
@@ -29,8 +29,8 @@ Anonysms is a web application designed to allow users to send anonymous SMS mess
 
 1. **Clone the repository**:
    ```
-   git clone https://github.com/zuck30/anonysms-web
-   cd anonysms-web
+   git clone https://github.com/zuck30/anonysmsweb
+   cd anonysmsweb
    ```
 
 2. **Set up a virtual environment** (recommended):
