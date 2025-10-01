@@ -67,7 +67,7 @@ Anonysms is a web application designed to allow users to send anonymous SMS mess
 
 <h2>Usage</h2>
 
-- **Launch App**: Run `python app.py` and open the provided URL in a browser (typically `http://localhost:5000`).
+- **Launch App**: Run `python app.py` and open the provided URL in a browser (typically `http://localhost:5000`) or `http://localhost:5001`.
 - **Send Messages**: Enter the recipient's phone number and message content in the web form. The interface provides real time validation and a character counter.
 - **View Feedback**: Receive flash messages indicating success or error after sending a message.
 - **Mobile Responsive**: Access the app on phones or tablets with a fully responsive design.
