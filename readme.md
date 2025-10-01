@@ -43,31 +43,39 @@ Anonysms is a web application designed to allow users to send anonymous SMS mess
    ```
    pip install -r requirements.txt
    ```
-   Ensure `requirements.txt` includes:
-   ```
-   flask
-   twilio
-   ```
 
-4. **Set up Twilio API credentials**:
+4. **Set up environment variables**:
    - Sign up at [Twilio](https://www.twilio.com/) to get an Account SID, Auth Token, and Twilio phone number.
-   - Create a `config.json` file in the project root:
-     ```json
-     {
-         "twilio_account_sid": "your-account-sid",
-         "twilio_auth_token": "your-auth-token",
-         "twilio_phone_number": "your-twilio-phone-number"
-     }
+   - Create a `.env` file in the project root and add your credentials:
+     ```env
+     SECRET_KEY='a-strong-and-secret-key'
+     TWILIO_ACCOUNT_SID='your-account-sid'
+     TWILIO_AUTH_TOKEN='your-auth-token'
+     TWILIO_PHONE_NUMBER='your-twilio-phone-number'
      ```
+   - The application uses `python-dotenv` to load these variables for local development.
 
 5. **Run the Flask app**:
    ```
    python app.py
    ```
 
+## Deploying to Render
+
+This application is ready to deploy on Render.
+
+1.  **Fork this repository** to your GitHub account.
+2.  **Create a new "Blueprint"** on Render and connect it to your forked repository.
+3.  Render will automatically detect the `render.yaml` file and configure the service.
+4.  **Create a secret group** on Render named `twilio-credentials` with your Twilio keys:
+    - `TWILIO_ACCOUNT_SID`
+    - `TWILIO_AUTH_TOKEN`
+    - `TWILIO_PHONE_NUMBER`
+5.  **Deploy!** Your application will be live at the URL provided by Render.
+
 <h2>Usage</h2>
 
-- **Launch App**: Run `python app.py` and open the provided URL in a browser (typically `http://localhost:5000`) or `http://localhost:5001`.
+- **Launch App**: Run `python app.py` and open the provided URL in a browser (typically `http://localhost:5001`).
 - **Send Messages**: Enter the recipient's phone number and message content in the web form. The interface provides real time validation and a character counter.
 - **View Feedback**: Receive flash messages indicating success or error after sending a message.
 - **Mobile Responsive**: Access the app on phones or tablets with a fully responsive design.

@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: anonysmsweb
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.4
+      - key: SECRET_KEY
+        generateValue: true
+      - key: TWILIO_ACCOUNT_SID
+        fromService:
+          type: secret
+          name: twilio-credentials
+          key: TWILIO_ACCOUNT_SID
+      - key: TWILIO_AUTH_TOKEN
+        fromService:
+          type: secret
+          name: twilio-credentials
+          key: TWILIO_AUTH_TOKEN
+      - key: TWILIO_PHONE_NUMBER
+        fromService:
+          type: secret
+          name: twilio-credentials
+          key: TWILIO_PHONE_NUMBER
