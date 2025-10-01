@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">
+            <i class="fas fa-shield-alt"></i>
+            anonysms
+        </h1>
+        <p class="hero-subtitle">Send Anonymous SMS Messages Securely</p>
+        <p class="hero-description">
+            A simple web application that allows you to send anonymous SMS messages 
+            using the Twilio API. Fast, secure, and easy to use.
+        </p>
+        <div class="hero-actions">
+            <a href="{{ url_for('send_sms') }}" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                Send SMS Now
+            </a>
+            <a href="{{ url_for('about') }}" class="btn btn-secondary">
+                <i class="fas fa-info-circle"></i>
+                Learn More
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-grid">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-user-secret"></i>
+            </div>
+            <h3>Anonymous</h3>
+            <p>Send messages without revealing your identity or personal number.</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Messages are delivered instantly through Twilio's reliable infrastructure.</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-globe"></i>
+            </div>
+            <h3>Global Reach</h3>
+            <p>Send messages to any phone number worldwide with proper country codes.</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Secure</h3>
+            <p>Built with security in mind and following Twilio's best practices.</p>
+        </div>
+    </div>
+</div>
+
+<div class="instructions">
+    <h2>How to Use</h2>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <p>Click "Send SMS Now"</p>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <p>Enter country code and phone number</p>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <p>Write your message</p>
+        </div>
+        <div class="step">
+            <div class="step-number">4</div>
+            <p>Send and done!</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
