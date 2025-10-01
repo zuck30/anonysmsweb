@@ -49,36 +49,34 @@ def send_sms():
             
             # Validate inputs
             errors = []
-            
+
             if not country_code:
                 errors.append("Country code is required")
-            elif not country_code.startswith('+'):
-                errors.append("Country code must start with '+'")
-            elif not country_code[1:].isdigit():
-                errors.append("Country code must contain only digits after '+'")
-            
+            elif not country_code.isdigit():
+                errors.append("Country code must contain only digits")
+
             if not phone_number:
                 errors.append("Phone number is required")
             elif not phone_number.isdigit():
                 errors.append("Phone number must contain only digits")
             elif len(phone_number) < 3 or len(phone_number) > 15:
                 errors.append("Phone number must be between 3-15 digits")
-            
+
             if not message:
                 errors.append("Message is required")
             elif len(message) > 1600:  # Twilio's maximum message length
                 errors.append("Message is too long (maximum 1600 characters)")
-            
+
             if errors:
                 for error in errors:
                     flash(error, 'error')
-                return render_template('send_sms.html', 
-                                    country_code=country_code,
-                                    phone_number=phone_number,
-                                    message=message)
-            
+                return render_template('send_sms.html',
+                                     country_code=country_code,
+                                     phone_number=phone_number,
+                                     message=message)
+
             # Combine country code and phone number
-            to_number = country_code + phone_number
+            to_number = f"+{country_code}{phone_number}"
             
             # Initialize Twilio client and send SMS
             client = Client(TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN)
