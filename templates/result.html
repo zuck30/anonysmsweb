@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Message Sent - anonysms{% endblock %}
+
+{% block content %}
+<div class="result-container">
+    {% if success %}
+    <div class="result-success">
+        <div class="result-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h1>Message Sent Successfully!</h1>
+        <div class="result-details">
+            <div class="detail-item">
+                <strong><i class="fas fa-phone"></i> To:</strong>
+                <span>{{ to_number }}</span>
+            </div>
+            <div class="detail-item">
+                <strong><i class="fas fa-comment"></i> Message:</strong>
+                <span class="message-preview">{{ message }}</span>
+            </div>
+            <div class="detail-item">
+                <strong><i class="fas fa-id-card"></i> SID:</strong>
+                <span class="sid">{{ sid }}</span>
+            </div>
+        </div>
+        <div class="result-actions">
+            <a href="{{ url_for('send_sms') }}" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                Send Another SMS
+            </a>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">
+                <i class="fas fa-home"></i>
+                Back to Home
+            </a>
+        </div>
+    </div>
+    {% else %}
+    <div class="result-error">
+        <div class="result-icon">
+            <i class="fas fa-exclamation-circle"></i>
+        </div>
+        <h1>Failed to Send Message</h1>
+        <p>There was an error sending your message. Please try again.</p>
+        <div class="result-actions">
+            <a href="{{ url_for('send_sms') }}" class="btn btn-primary">
+                <i class="fas fa-redo"></i>
+                Try Again
+            </a>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">
+                <i class="fas fa-home"></i>
+                Back to Home
+            </a>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
