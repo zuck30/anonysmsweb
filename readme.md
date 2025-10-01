@@ -22,7 +22,7 @@ A project for sending anonymous SMS messages with a modern web interface.
 
 <h2> Project Overview</h2>
 
-Anonysms is a web application designed to allow users to send anonymous SMS messages securely. Built with Flask, it offers a modern, responsive interface that works seamlessly across devices. The application includes real-time input validation, live character counting, and clear success/error notifications via flash messages. Integration with the Twilio API ensures reliable message delivery.
+Anonysmsweb is a web application designed to allow users to send anonymous SMS messages securely. Built with Flask, it offers a modern, responsive interface that works seamlessly across devices. The application includes real-time input validation, live character counting, and clear success/error notifications via flash messages. Integration with the Twilio API ensures reliable message delivery.
 
 
 <h2> Installation</h2>
