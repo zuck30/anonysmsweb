@@ -1,0 +1,5 @@
+.env
+.*env
+# Environment variables file
+# This file should not be committed to version control
+# It contains sensitive information such as API keys, database URLs, etc.
