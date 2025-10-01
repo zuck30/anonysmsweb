@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block title %}Send SMS - anonysms{% endblock %}
+
+{% block content %}
+<div class="sms-container">
+    <div class="sms-form">
+        <h1><i class="fas fa-paper-plane"></i> Send Anonymous SMS</h1>
+        <p class="form-description">Send an anonymous SMS message to any phone number worldwide.</p>
+        
+        <form method="POST" class="sms-form-content">
+            <div class="form-group">
+                <label for="country_code">
+                    <i class="fas fa-flag"></i>
+                    Country Code
+                </label>
+                <div class="input-with-prefix">
+                    <span class="input-prefix">+</span>
+                    <input type="text" 
+                           id="country_code" 
+                           name="country_code" 
+                           value="{{ country_code or '' }}"
+                           placeholder="1"
+                           maxlength="4"
+                           required
+                           pattern="[0-9]+"
+                           title="Enter digits only (without +)">
+                </div>
+                <small>Example: 1 for USA, 44 for UK, 255 for Tanzania</small>
+            </div>
+
+            <div class="form-group">
+                <label for="phone_number">
+                    <i class="fas fa-phone"></i>
+                    Phone Number
+                </label>
+                <input type="tel" 
+                       id="phone_number" 
+                       name="phone_number" 
+                       value="{{ phone_number or '' }}"
+                       placeholder="0000000000"
+                       maxlength="15"
+                       required
+                       pattern="[0-9]+"
+                       title="Enter digits only">
+                <small>Enter the phone number without country code (digits only)</small>
+            </div>
+
+            <div class="form-group">
+                <label for="message">
+                    <i class="fas fa-comment"></i>
+                    Message
+                </label>
+                <textarea id="message" 
+                          name="message" 
+                          placeholder="Enter your message here..."
+                          maxlength="1600"
+                          required
+                          rows="5">{{ message or '' }}</textarea>
+                <div class="char-count">
+                    <span id="char-count">0</span>/1600 characters
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-large">
+                    <i class="fas fa-paper-plane"></i>
+                    Send SMS
+                </button>
+                <a href="{{ url_for('index') }}" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </a>
+            </div>
+        </form>
+    </div>
+
+    <div class="sms-info">
+        <h3><i class="fas fa-info-circle"></i> Important Notes</h3>
+        <ul>
+            <li>Messages are sent anonymously through Twilio</li>
+            <li>Ensure you have proper authorization to send messages</li>
+            <li>Messages may be subject to carrier fees</li>
+            <li>Maximum message length is 1600 characters</li>
+            <li>Use responsibly and follow local laws</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const messageTextarea = document.getElementById('message');
+    const charCount = document.getElementById('char-count');
+    
+    messageTextarea.addEventListener('input', function() {
+        charCount.textContent = this.value.length;
+    });
+    
+
+    charCount.textContent = messageTextarea.value.length;
+});
+</script>
+{% endblock %}
