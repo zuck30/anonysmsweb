@@ -1,5 +1,5 @@
 # Anonysms Web
-A project for sending anonymous SMS messages with a modern web interface.
+Send anonymous SMS messages on web.
 
 ![Banner](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:43cea2,100:185a9d&text=AnonysmsWeb&textBg=false&desc=Secure%20anonymous%20messaging%20solution&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5)
 
