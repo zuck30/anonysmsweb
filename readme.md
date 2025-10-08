@@ -119,3 +119,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 <div align="center">
 <p><strong>Zuck30.</strong></p>
 </div>
+
+<h2> TODO::</h2>
+
+- Buy a twilio phone number
+- Donation to keep project alive.
