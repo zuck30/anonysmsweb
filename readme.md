@@ -106,15 +106,14 @@ This application is ready to deploy on Render.
 ![tools](https://skillicons.dev/icons?i=vscode,git,github)
 
 
-<h2>🤝 Contributing</h2>
+<h2>Issues</h2>
 
-Contributions are welcome! Please submit a pull request or open an issue for bug reports, feature requests, or improvements.
+Please submit a pull request or open an issue for bug reports, feature requests, or improvements.
 
-<h2>📜 License</h2>
+<h2> License</h2>
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-<h2>🙏 Acknowledgments</h2>
 
 <div align="center">
 <p><strong>Zuck30.</strong></p>
