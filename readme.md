@@ -114,11 +114,6 @@ Please submit a pull request or open an issue for bug reports, feature requests,
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-
-<div align="center">
-<p><strong>Zuck30.</strong></p>
-</div>
-
 <h2> TODO::</h2>
 
 - Buy a twilio phone number
